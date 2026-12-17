@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In | LearnPath</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="auth-body">
+
+    <header class="navbar auth-navbar">
+        <a href="index.html" class="logo">Learn<span>Path</span></a>
+        <a href="index.html" class="back-link">← Back to Home</a>
+    </header>
+
+    <main class="auth-main">
+        <section class="auth-card">
+            <div class="auth-icon">📚</div>
+
+            <p class="tagline">WELCOME BACK</p>
+            <h1>Sign in to LearnPath</h1>
+            <p class="auth-description">
+                Continue your learning journey.
+            </p>
+
+            <form action="#" method="post">
+                <div class="form-group">
+                    <label for="email">Email address</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="you@example.com"
+                        autocomplete="email"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        placeholder="Enter your password"
+                        autocomplete="current-password"
+                        required
+                    >
+                </div>
+
+                <div class="form-options">
+                    <label class="remember-label">
+                        <input type="checkbox" name="remember">
+                        Remember me
+                    </label>
+
+                    <a href="#" class="forgot-link"
+                       onclick="alert('Password recovery will be added later.'); return false;">
+                        Forgot password?
+                    </a>
+                </div>
+
+                <button type="submit" class="btn signin-button">
+                    Sign In
+                </button>
+            </form>
+
+            <p class="signup-text">
+                New to LearnPath?
+                <a href="#"
+                   onclick="alert('Registration will be added later.'); return false;">
+                    Create an account
+                </a>
+            </p>
+
+            <div class="auth-divider">
+                <span>YOUR LEARNING JOURNEY</span>
+            </div>
+
+            <p class="auth-footer">
+                Learn at your own pace. Improve every day.
+            </p>
+        </section>
+    </main>
+
+    <footer class="footer auth-footer-bottom">
+        <p>© 2026 LearnPath. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
